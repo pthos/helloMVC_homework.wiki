@@ -38,5 +38,5 @@
 
 - DoLogin.java에서 CustomerService로부터 객체를 받아오고 받은 id(아이디), password(비밀번호)로 service.login을 호출한다.
 
-service.login을 customer변수에 저장후 값이 존재하면 LoginSuccess.jsp(customer 객체 전달)로 이동, 값이 존재하지 않는다면 LoginFail.jsp(id객체 전달)로 이동한다. 
+- service.login을 customer변수에 저장후 값이 존재하면 LoginSuccess.jsp(customer 객체 전달)로 이동, 값이 존재하지 않는다면 LoginFail.jsp(id객체 전달)로 이동한다. 
  
